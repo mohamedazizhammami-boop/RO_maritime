@@ -8,7 +8,7 @@ borderColor = "#DCE3EB"
 font = "sans serif"
 
 [server]
-headless = false
+headless = true
 
 [client]
 toolbarMode = "minimal"
